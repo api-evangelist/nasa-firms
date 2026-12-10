@@ -87,7 +87,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Nasa Firms Agentic Access](https://apis.io/agentic-access/nasa-firms/nasa-firms-agentic-access/)
+- [NASA FIRMS Agentic Access](https://apis.io/agentic-access/nasa-firms/nasa-firms-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -125,35 +125,36 @@ Postman and Open Collection request collections.
 - [NASA FIRMS Area Fire Detections KML Fire Footprints API](https://apis.io/collections/nasa-firms/open-nasa-firms-kml-fire-footprints-api/)
 - [NASA FIRMS Area Fire Detections Missing Data API](https://apis.io/collections/nasa-firms/open-nasa-firms-missing-data-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [NASA FIRMS — jsonschema rules](https://apis.io/rules/nasa-firms/nasa-firms-jsonschema-spectral-rules/)
+- [NASA FIRMS API Rules](https://apis.io/rules/nasa-firms/nasa-firms-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Nasa Firms Domain Security](https://apis.io/security/nasa-firms/nasa-firms-domain-security/)
+- [NASA FIRMS Domain Security](https://apis.io/security/nasa-firms/nasa-firms-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Nasa Firms Plans Pricing](https://apis.io/plans/nasa-firms/nasa-firms-plans-pricing/)
+- [NASA FIRMS Plans Pricing](https://apis.io/plans/nasa-firms/nasa-firms-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Nasa Firms Rate Limits](https://apis.io/rate-limits/nasa-firms/nasa-firms-rate-limits/)
+- [NASA FIRMS Rate Limits](https://apis.io/rate-limits/nasa-firms/nasa-firms-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Nasa Firms Finops](https://apis.io/finops/nasa-firms/nasa-firms-finops/)
+- [NASA FIRMS Finops](https://apis.io/finops/nasa-firms/nasa-firms-finops/)
 
 ## Where to find this API
 
@@ -168,18 +169,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 59.7 |
+| Contract quality | 66.0 |
 | Contract governance | 23.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 26.3 |
+| Access clarity | 27.7 |
 
-**Agent readiness 26.6** — agent-aware
+**Agent readiness 34.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,7 +190,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -202,8 +203,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Government & Public Sector
+**Regulatory alignment 14.7** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nasa-firms/](https://apis.io/providers/nasa-firms/).
 
